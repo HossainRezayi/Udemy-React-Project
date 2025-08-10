@@ -1,0 +1,12 @@
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.count {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
